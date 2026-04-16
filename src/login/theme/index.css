@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/geist-mono';
+@import '@fontsource-variable/geist';
+
+/* Local copy of @yodiwo/shared-styles foundation */
+@import './theme-light.css';
+@import './theme-dark.css';
+@import './shadows.css';
+@import './preset.css';
+@import './base.css';
+
+/* Force the Geist font family for the whole login flow */
+:root {
+    --font-sans: 'Geist Variable', sans-serif;
+}
+
+html,
+body {
+    font-family: var(--font-sans);
+}

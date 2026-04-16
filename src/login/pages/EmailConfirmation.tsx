@@ -21,9 +21,13 @@ export default function EmailConfirmation(props: PageProps<Extract<KcContext, { 
             headerNode={<></>}
         >
             {magicLinkContinuation.sameBrowser && (
-                <div>
-                    <div style={{ marginBottom: ".5rem" }}>{msg("magicLinkSuccessfulLogin")}</div>
-                    <a href={magicLinkContinuation.url} id="mode-barcode">
+                <div className="flex flex-col gap-3">
+                    <div className="text-sm text-foreground">{msg("magicLinkSuccessfulLogin")}</div>
+                    <a
+                        href={magicLinkContinuation.url}
+                        id="mode-barcode"
+                        className="text-primary text-sm font-medium underline-offset-4 hover:underline"
+                    >
                         {msg("loginPage")}
                     </a>
                 </div>
