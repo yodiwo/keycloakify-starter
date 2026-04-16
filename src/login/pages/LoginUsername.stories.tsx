@@ -73,6 +73,13 @@ export const WithTwoSocialProviders: Story = {
                             providerId: "microsoft",
                             displayName: "Microsoft",
                             iconClasses: "fa fa-windows"
+                        },
+                        {
+                            loginUrl: "linkedin",
+                            alias: "linkedin",
+                            providerId: "linkedin",
+                            displayName: "LinkedIn",
+                            iconClasses: "fa fa-linkedin"
                         }
                     ]
                 }
